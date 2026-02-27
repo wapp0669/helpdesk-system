@@ -1,0 +1,13 @@
+[{"id":1772177176405,"name":"Jana","issue":"Technical issue","status":"Open"},{"id":1772177207268,"name":"Dhina","issue":"Server","status":"Open"}]
+
+[
+  {
+    "id": 170000000,
+    "name": "Jana",
+    "issue": "Laptop not working",
+    "priority": "High",
+    "status": "Open",
+    "assignedTo": "Unassigned",
+    "createdAt": "2026-02-27"
+  }
+]

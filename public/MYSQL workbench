@@ -1,0 +1,12 @@
+CREATE DATABASE helpdesk;
+USE helpdesk;
+
+CREATE TABLE tickets(
+ id BIGINT PRIMARY KEY,
+ name VARCHAR(100),
+ issue TEXT,
+ priority VARCHAR(20),
+ status VARCHAR(20),
+ assignedTo VARCHAR(50),
+ createdAt VARCHAR(50)
+);
